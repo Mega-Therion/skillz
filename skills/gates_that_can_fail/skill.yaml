@@ -1,0 +1,27 @@
+name: gates_that_can_fail
+title: Design gates that can fail
+description: Design a verification gate with a negative case, a numeric budget, and a live re-run, so a pass means the failure was actually exercised and not only the happy path.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 9d68b4a8
+  - BLK-1176
+  - BLK-1181
+  - BLK-1172
+  - BLK-1173
+  - bdd64209
+  - 570d7cd3
+  - 4f3a58aa
+  - message:assistant-msg-3a4e74fa-d923-acbf-5a71-1aded2fe5dbc
+  measurement:
+    proxy_metric_id: gate_passes_later_overturned
+    success_criterion: Zero gate passes announced in the window are later overturned for a failure the gate should have caught, and every announced gate pass names its negative case, its numeric budget, and its live re-run handle.
+    window_days: 30
+  needs_review: false
+  rationale: 'Three separate gates in the same window passed without exercising the failure they existed to catch: the identity gate passed with truncation present and supervision never tested its alert (web Claude verdict 9d68b4a8); the Fix 5 gate passed while two providers answered one thread (BLK-1176, fixed only when the gate covered the ticketed first turn, BLK-1181); and gate 4 passed 16 of 16 while its alert arrived at 299 seconds against a five-minute deadline, with the margin fix never re-run live (message:assistant-msg-3a4e74fa-d923-acbf-5a71-1aded2fe5dbc), after the gateway had sat down about seven hours unnoticed (bdd64209 to 4f3a58aa) and the Fix 4 notify file sat empty since Oct 25. A gate that cannot fail is a pass that proves nothing, so this skill codifies the negative case, numeric budget, end-to-end alert test, and live re-run as the gate itself. Skill search found no existing skill covering gate design; verify_outcome_before_announcing covers announcing a claim, not designing the gate. Rejected candidates: the deterministic handoff-suppression and recurring-failure hypotheses are objective-loop prompt and policy level, immutable in this loop; the 85 terminal tool failures carry no per-failure detail beyond tool names and call ids, so any proposal on them would be speculation; the beginner Python quiz miscalibration was a single instance corrected in session by the debugging-first pivot.'
+  review_after: 2026-12-12T02:49:53.747508+00:00
+  reviewed_at: 2026-11-12T02:49:53.747508+00:00
+  run_id: sirun_6b93bc12708a4d0ca871bef1a38e8ae1

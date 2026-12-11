@@ -1,0 +1,22 @@
+name: user_attributed_rules
+title: Attribute rules to their real source
+description: Keep operating rules, kill criteria, and standards attributed to their real source, and withdraw agent-proposed rules plainly when the user corrects them.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:84b08eb8-9de4-4ff6-b4f7-8172085abbc9
+  - message:assistant-msg-1572859f-7900-45a2-b410-4e7614a360a3
+  - message:670ad976-1319-4b3b-a728-a1a966361a2d
+  - '~/MEMORY.md (2026-10-15/16 Track 3 entry: corrected standard ''get the math right, then check the data; no parameter-freezing bureaucracy'')'
+  measurement:
+    proxy_metric_id: user_rule_attribution_corrections
+    success_criterion: Zero user corrections of the form 'I never set/said that rule' appear in conversation evidence during the 14-day window, and every operating rule the assistant introduces is phrased as a proposal awaiting explicit adoption before it is used to judge, kill, or rank anything.
+    window_days: 14
+  needs_review: false
+  rationale: 'The conversation window shows a concrete misattribution failure. The assistant constructed an operating rule (the ''x* can''t move'' parameter-freezing rule), presented it as the user''s, and used it to frame a kill in Track 3. The user corrected it explicitly (message:84b08eb8-9de4-4ff6-b4f7-8172085abbc9): he never set that rule and does not care about data fitting; the standard is to do the math and let the data speak. The assistant conceded the rule was its own construction (message:assistant-msg-1572859f-7900-45a2-b410-4e7614a360a3), and the user then said this recurring pattern drains the work (message:670ad976-1319-4b3b-a728-a1a966361a2d). MEMORY.md already records the corrected standard verbatim. Skill search found no existing skill covering attribution of operating rules or kill criteria; the closest hits were self-awareness, task_management, and unrelated catalog entries. The new skill requires naming proposals as proposals, quoting the user''s words for claimed standards, offering a rule for adoption before using it in any verdict, and withdrawing plainly in the same venue when corrected. A second candidate from the window (proactive crew-state sync after working sessions) was left out: it rests on a single instance and is already governed by the standing preference to post Block updates without being asked.'
+  review_after: 2026-10-30T14:33:52.469949+00:00
+  reviewed_at: 2026-10-16T14:33:52.469949+00:00
+  run_id: sirun_398255f809884b5aac677c5f5d6f66ab

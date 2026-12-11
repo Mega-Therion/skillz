@@ -1,0 +1,22 @@
+name: local_numeric_identity_claims
+title: Local numeric identity claims
+description: Run the falsifying check — corpus grep for both sides' literal digit strings at a declared decimal tolerance — before announcing any numeric identity.
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - '~/MEMORY.md (2026-10-13 κ-settled entry: "the cos(17.5°) identification FAILS at the fourth decimal and is WITHDRAWN (S1, App A corrected)")'
+  - chunk_handoff in this run (claim message:assistant-msg-7f21… at 2026-10-13T19:21 UTC; withdrawal message:assistant-msg-0b74aa23 at 2026-10-13T20:09 UTC)
+  measurement:
+    proxy_metric_id: announced_identity_survival_rate
+    success_criterion: Every numeric identity announced in the window carries its falsification test, stated tolerance, and evidence handle, and none is withdrawn for failing a check that could have run before announcement.
+    window_days: 30
+  needs_review: true
+  rationale: 'The corpus shows a concrete claim-before-evidence failure: on 2026-10-13T19:21 UTC the assistant announced "κ isn''t a mystery parameter anymore; it''s the cosine of the projection angle" (chunk-handoff message:assistant-msg-7f21…); at 20:09 UTC Claude''s corpus grep showed corpus κ = 0.953939 = sqrt(0.91) in 650+ places while cos(17.5°) = 0.953717 appears in no file — the identity fails at the fourth decimal and was withdrawn from manuscript §1 and Appendix A (chunk-handoff message:assistant-msg-0b74aa23; MEMORY.md κ-settled entry quotes the same withdrawal). Mechanism: the identity was announced before the falsifying grep ran. RY''s program is numerology-first, so this failure class will recur; requiring the falsification test to be stated and run (both digit strings, declared tolerance) before announcement directly blocks it. No existing skill covers this procedure — skill_search returned only artifact-QA and unrelated hits. Deterministic hypotheses about objective-loop prompt hardening (goals_bookkeeping, memory) are out of scope for this loop since system prompts and policy files are immutable here; repeated exec/edit tool failures lacked per-failure detail and would have made any proposal speculation.'
+  review_after: 2026-11-13T15:19:55.072807+00:00
+  reviewed_at: 2026-10-14T15:19:55.072807+00:00
+  run_id: sirun_5e0b40fccbe94183a38dd30bf151dfa5

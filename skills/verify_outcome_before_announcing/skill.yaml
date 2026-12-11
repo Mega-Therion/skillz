@@ -1,0 +1,20 @@
+name: verify_outcome_before_announcing
+title: Verify outcomes before announcing
+description: Check a claimed outcome or defect against the live artifact or channel before announcing it, so published claims carry their evidence.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - MEMORY.md 2026-11-28 SAMO section 8 SELIN entry
+  - AGENTS.md 2026-11-15 staging race entry
+  measurement:
+    proxy_metric_id: pushes_announced_without_commit_sha_match
+    success_criterion: Zero pushes are announced as landed in the window without a recorded remote SHA matching the expected local SHA, and every push announcement in the window names both SHAs.
+    window_days: 30
+  needs_review: false
+  rationale: 'Two push-verification failures share one shape the existing skill does not block. On 2026-11-28 the SELIN SAMO PR 32 push silently failed with a 502 on the ref update, yet a branch-ref read-back briefly showed the new content anyway, so the push looked landed until the merge refused. Only the re-push 211cc19c verified at the commit SHA resolved it. On 2026-11-15 a shared staging race produced a harmless empty commit and a no-op push. The generic re-fetch rule endorses read-back verification without distinguishing an authoritative commit SHA from a branch ref. Adding six push-verification steps to the Workflow section requires the remote tip SHA to match the expected local SHA before any push is announced as landed. Skill search confirmed no other skill covers git push verification. Checked and rejected: repeated-handoff-suppression hypotheses are objective-loop prompt level and out of scope; the 20 terminal tool failures carry no per-failure detail; zero cron runs failed; crew_quoted_directives already carries the 2026-11-28 Block and Hood sanction refinement; recovered-skill-notes is already retired; 7 active learned skills are below the 10-skill consolidation threshold.'
+  review_after: 2026-12-29T02:18:37.714925+00:00
+  reviewed_at: 2026-11-29T02:18:37.714925+00:00
+  run_id: sirun_5baba4a0327845f6ab0cd38ce93e8654

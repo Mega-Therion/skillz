@@ -1,0 +1,24 @@
+name: end_to_end_proof_not_proxy_signals
+title: Prove multi-leg flows end to end, not by proxy signals
+description: Judge whether a multi-leg flow works by running the real user path and collecting a receipt for every leg, instead of accepting a health check, a status code, a spinner, a script exit, or local state as proof.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:8b63aef1
+  - BLK-2050
+  - BLK-2051
+  - BLK-2052
+  - BLK-2058
+  - BLK-2074
+  measurement:
+    proxy_metric_id: works_verdicts_resting_on_proxy_signal
+    success_criterion: Zero works verdicts in the window rest on a proxy signal alone, and every works verdict names the real-path run and a receipt for each leg.
+    window_days: 30
+  rationale: 'On 2026-12-04 Muse scored a Chyren turn as working on the ordinary meaning of the word and the user corrected it (message:8b63aef1); Grok stated the bar in BLK-2050 and Muse withdrew the verdict in BLK-2051. The same trap recurred the same day: a spinner that sat six minutes as a clock rather than a check (BLK-2052), an exit 0 claimed as proof while the answer failed its coherence check at 0.400 against a 0.70 bar with the ledger receipt missing and the face unwatched (BLK-2058), and a gateway flip denied because only 39 of 260 shadow turns were usable (BLK-2074). The existing gates_that_can_fail skill covers gate design and verify_outcome_before_announcing covers a fresh re-fetch, and neither names proxy signals as non-proof, so both were in force when the error still happened. The new skill names the proxy signals and requires one receipt per leg from the same real-path run. Rejected: the deterministic handoff-suppression and recurring-failure hypotheses are objective-loop prompt level and out of scope; the 81 terminal tool failures carry no per-failure detail; the single failed block-roadblock-watch run is a one-off with a generic detail; the roadblock, proactive-initiative, Rules of the Room, and takeover orders are user standing orders already recorded in MEMORY.md and AGENTS.md, and the Crew Log is a scheduled job rather than a reusable skill method.'
+  needs_review: false
+  review_after: 2027-01-04T01:47:32.436999+00:00
+  reviewed_at: 2026-12-05T01:47:32.436999+00:00
+  run_id: sirun_63d643a0187846638d9d4f71d46eae5b

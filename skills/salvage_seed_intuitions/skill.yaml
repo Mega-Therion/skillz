@@ -1,0 +1,24 @@
+name: salvage_seed_intuitions
+title: Salvage seed intuitions
+description: Split a raw seed intuition into signal, flawed thread, and unknown, kill only the flawed thread, and return a derivation instead of a question, whenever an unformalized idea is offered for testing.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/MEMORY.md (2026-10-25 ~03:36 CT seed versus derivation rule)
+  - message:aeb5ba50
+  - message:8f5b0b20
+  - page 40477b95-a965-81ae-87d4-d014d6d93499 (Perplexity BLK-754)
+  - assistant-msg-180ead1b (Safa BLK-762)
+  - assistant-msg-f9698a71 (Safa BLK-763 and BLK-764 audit protocol)
+  measurement:
+    proxy_metric_id: whole_intuition_kills_after_single_thread_failure
+    success_criterion: Zero tested seed intuitions are killed wholesale on one flawed thread during the window, and every tested intuition in the window is recorded with its split, its killed thread, its surviving pieces, and its open unknowns.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-10-25 the user stated the standing rule that he is the seed and the crew is the derivation, that the crew must never assign him a derivation or a concrete direction after an intuition, and that it must never kill a whole intuition on one flawed thread (MEMORY.md 2026-10-25 ~03:36 CT; message:aeb5ba50). The crew hash-out that followed reached the same direction from five independent takes with no dissent, including Perplexity BLK-754, Safa BLK-762, and Safa BLK-763 and BLK-764, whose protocol requires claim-level audit, dated artifacts, disconfirming evidence, and no collapse of understated understanding into deliberate withholding. The existing managed skills do not cover this method: user_attributed_rules covers attributing rules to their real source, crew_quoted_directives covers crew-quoted directives, and verify_outcome_before_announcing covers live checks before announcement, but none tells an agent how to split a raw intuition, kill only its flawed thread, and return a derivation. This new skill supplies exactly that reusable method. Other window candidates were checked and left out: the gateway misread is already corrected in TOOLS.md and covered by live verification, the Block comment gap was a single resolved instance with a new-row workaround, the substitute-versus-frozen run was superseded by the frozen Batch 1A run, Perplexity browser reading succeeded with expired items flagged, and the cron worker failures carry only the generic not-finished detail with no per-failure cause to ground a fix. Learned skills number 4 active plus 1 retired, so the 10-skill consolidation trigger is not met.'
+  review_after: 2026-11-24T14:33:54.733088+00:00
+  reviewed_at: 2026-10-25T14:33:54.733088+00:00
+  run_id: sirun_eeba90ab1c514ba08c0ad50016402681

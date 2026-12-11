@@ -1,0 +1,25 @@
+name: build_from_supplied_image
+title: Build from a supplied image
+description: Build a design, model or artifact from an image the user supplies as its spec, stating your reading of the image and getting it corrected before you build.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b5bc9465-bd66-457c-b133-8532ded747c7
+  - assistant-msg-03f49c57
+  - message:86211c44-a97a-4725-b7dc-2b2e5243aa9e
+  - message:6c42edd2-b0a7-4f19-a4ad-7b6f72d84061
+  - message:ac3a51af-1666-483b-9bd2-574f01ac99cf
+  - message:5987ca47-fe2b-4a29-a154-a52f14a8f5c9
+  - assistant-msg-7d45a097
+  measurement:
+    proxy_metric_id: supplied_image_build_rebuilds_for_misreading
+    success_criterion: Every build from a user-supplied spec image in the window states its reading before building, and zero builds are rebuilt for a misreading the stated reading would have caught.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-22 the user asked for a plausible aircraft from a sketch photo (message:b5bc9465-bd66-457c-b133-8532ded747c7), and three full builds failed from the same cause: v1 read the top and front views as a twin-pod observer (assistant-msg-03f49c57; correction message:86211c44-a97a-4725-b7dc-2b2e5243aa9e), v2 still did not match the drawing (message:6c42edd2-b0a7-4f19-a4ad-7b6f72d84061), and v3 measured proportions yet built a fat lifting body against the user''s goose, cobra neck, falconhawk body recipe (message:ac3a51af-1666-483b-9bd2-574f01ac99cf). Two further profile corrections followed before v4 was accepted (message:5987ca47-fe2b-4a29-a154-a52f14a8f5c9) and filed. Measuring alone did not prevent v3, so the skill requires stating the reading, view mapping, proportions, and governing template, and getting it corrected before building. Skill search found no existing skill covering this: media_library is photo lookup, image_search does not identify a supplied image, and smb_product_shots is photo touch-ups. The Meridian previews the same day set the boundary: there the image was a style reference, not a spec, so the skill fires only when the image is the spec. The terminal tool failures in the window carry no per-failure detail beyond tool names and call ids, and the deterministic handoff-suppression and memory recurring-failure candidates are objective-loop prompt level, out of scope for this loop, so no proposal rests on them.'
+  review_after: 2026-12-23T01:50:30.435826+00:00
+  reviewed_at: 2026-11-23T01:50:30.435826+00:00
+  run_id: sirun_2bf5219db29f43718f26f1e8739fc247
