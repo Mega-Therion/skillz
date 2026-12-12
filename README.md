@@ -56,6 +56,23 @@ marketplace source (marketplace packaging is a later step, see below).
   gates-that-can-fail, verify-outcome-before-announcing,
   end-to-end-proof-not-proxy-signals, build-from-supplied-image.
 
+- **15 skills from obra/superpowers** (`github.com/obra/superpowers`,
+  commit `522986da`, MIT): the methodology set — brainstorming,
+  test-driven-development, systematic-debugging, writing-plans,
+  executing-plans, subagent-driven-development, dispatching-parallel-agents,
+  requesting/receiving-code-review, verification-before-completion,
+  finishing-a-development-branch, using-git-worktrees, writing-skills,
+  using-superpowers, diagnosing-superpowers. Script audit 2026-12-12;
+  one flag recorded in `SKILLS.md` (brainstorming companion brand logo).
+- **26 skills from addyosmani/agent-skills**
+  (`github.com/addyosmani/agent-skills`, commit `57d90c8b`, MIT):
+  production engineering — api-and-interface-design, ci-cd-and-automation,
+  code-review-and-quality, security-and-hardening, performance-optimization,
+  context-engineering, spec-driven-development, and 19 more. Script audit
+  2026-12-12; one flag recorded in `SKILLS.md` (audit-a11y.sh npx fetch).
+  Its test-driven-development landed as
+  `test-driven-development-addyosmani` (name collision with superpowers).
+
 Skipped from the Anthropic collection on purpose: internal-comms,
 brand-guidelines, academy-guide, slack-gif-creator (Anthropic- or
 Slack-specific) and discernment-nudge (appends follow-up questions to

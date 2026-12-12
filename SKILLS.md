@@ -28,6 +28,48 @@ A skill with no row here is not verified and does not belong in the repo.
 | end-to-end-proof-not-proxy-signals | crew (Muse custom skills) | — | Crew internal | Muse, 2026-12-11 | Learned in daily skill-review loop |
 | build-from-supplied-image | crew (Muse custom skills) | — | Crew internal | Muse, 2026-12-11 | Learned in daily skill-review loop |
 
+| brainstorming | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12; Companion server local-only + token auth; FLAG: brand logo loads from primeradiant.com unless SUPERPOWERS_DISABLE_TELEMETRY set (IP+version only, no data sent) |
+| diagnosing-superpowers | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| dispatching-parallel-agents | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| executing-plans | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| finishing-a-development-branch | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| receiving-code-review | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| requesting-code-review | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| subagent-driven-development | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| systematic-debugging | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| test-driven-development | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| using-git-worktrees | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| using-superpowers | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| verification-before-completion | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| writing-plans | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| writing-skills | obra/superpowers | 522986da | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| accessibility-engineering | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12; FLAG: audit-a11y.sh fetches pinned @axe-core/cli + pa11y via npx --yes at runtime; fails closed |
+| api-and-interface-design | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| browser-testing-with-devtools | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| ci-cd-and-automation | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| code-review-and-quality | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| code-simplification | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| constraint-driven-development | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| context-engineering | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| debugging-and-error-recovery | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| deprecation-and-migration | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| documentation-and-adrs | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| doubt-driven-development | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| frontend-ui-engineering | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| git-workflow-and-versioning | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| idea-refine | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| incremental-implementation | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| interview-me | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| observability-and-instrumentation | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| performance-optimization | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| planning-and-task-breakdown | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| security-and-hardening | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| shipping-and-launch | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| source-driven-development | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| spec-driven-development | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| test-driven-development-addyosmani | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12; Renamed from test-driven-development (name collision with superpowers skill); frontmatter name updated |
+| using-agent-skills | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+
 ## Deliberately excluded
 
 - internal-comms, brand-guidelines, academy-guide, slack-gif-creator
