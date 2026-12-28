@@ -69,6 +69,13 @@ A skill with no row here is not verified and does not belong in the repo.
 | spec-driven-development | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
 | test-driven-development-addyosmani | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12; Renamed from test-driven-development (name collision with superpowers skill); frontmatter name updated |
 | using-agent-skills | addyosmani/agent-skills | 57d90c8b | MIT | Muse, 2026-12-12 | Script audit passed 2026-12-12 |
+| build_from_supplied_image | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; read supplied spec image before building |
+| crew_quoted_directives | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; Block/Hood crew-quoted directive handling |
+| end_to_end_proof_not_proxy_signals | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; prove multi-leg flows end-to-end with receipts |
+| gates_that_can_fail | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; state failure & numeric budget before writing gate |
+| salvage_seed_intuitions | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; preserve original wording before splitting signal |
+| user_attributed_rules | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; separate agent proposals from user-set rules |
+| verify_outcome_before_announcing | first-party (gAIng crew) | main | internal | Geo, 2026-12-27 | Indexed in BLK-4312 audit; verify live artifact fresh before announcing |
 
 ## Deliberately excluded
 

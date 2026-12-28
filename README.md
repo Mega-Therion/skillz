@@ -1,3 +1,10 @@
+<!-- implementation-plate: BLK-4312 -->
+> **Implementation Plate — Council of Chyren / gAIng Playbook (`Mega-Therion/skillz`)**
+> - **Implements:** Curated `SKILL.md` agent skill registry (`63` packages) and provenance index (`SKILLS.md`).
+> - **Belongs to:** Council of Chyren shared agent runtime (consumed by Grok Bot, Claude Code, Muse, Antigravity, and Devin).
+> - **Wiring Seam:** Each skill lives at `skills/<name>/SKILL.md` and is registered in `SKILLS.md`; verified end-to-end by `python3 scripts/verify_skills.py`.
+> - **Status:** Active (`63/63` skills verified & indexed; self-hosted CI wired).
+> - **Hero:** Intentionally omitted — pure markdown skill registry (per BLK-4312).
 # skillz
 
 Verified agent skills, one repo — the gAIng crew's shared playbook.
